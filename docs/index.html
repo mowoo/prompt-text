@@ -323,6 +323,99 @@
     ::-webkit-scrollbar-track { background: var(--ink); }
     ::-webkit-scrollbar-thumb { background: var(--border2); }
     ::-webkit-scrollbar-thumb:hover { background: var(--accent); }
+
+    /* ════════════════════════════════
+       RWD — Tablet  ≤ 860px
+    ════════════════════════════════ */
+    @media (max-width: 860px) {
+      .feature-grid { grid-template-columns: repeat(2, 1fr); }
+      h2 { font-size: 22px; }
+    }
+
+    /* ════════════════════════════════
+       RWD — Mobile  ≤ 640px
+    ════════════════════════════════ */
+    @media (max-width: 640px) {
+      /* noise is CPU-heavy on mobile */
+      body::before { display: none; }
+      body { font-size: 14px; }
+
+      /* layout */
+      .page { padding: 0 16px 56px; }
+
+      /* nav — hide links, show only brand + scroll */
+      nav { padding: 10px 0; }
+      .nav-inner {
+        gap: 14px; padding: 0 16px;
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+      .nav-inner::-webkit-scrollbar { display: none; }
+      .nav-inner a { font-size: 12px; letter-spacing: .05em; }
+      .nav-brand { font-size: 13px !important; }
+
+      /* hero */
+      .hero { padding: 36px 0 28px; }
+      .hero h1 { font-size: clamp(22px, 7vw, 34px); line-height: 1.2; }
+      .hero-eyebrow { font-size: 11px; }
+      .hero-desc { font-size: 14px; max-width: 100%; }
+      .hero-img { min-height: 200px; }
+
+      /* badges wrap */
+      .badges { gap: 6px; }
+      .badge { font-size: 11px; padding: 4px 10px; }
+
+      /* sections */
+      section { padding: 32px 0; }
+      h2 { font-size: 20px; margin-bottom: 18px; }
+      h3 { font-size: 14px; margin: 24px 0 10px; }
+      p { font-size: 14px; }
+      .section-label { font-size: 11px; }
+
+      /* feature grid — single column */
+      .feature-grid { grid-template-columns: 1fr; }
+      .feature-card { padding: 16px; }
+      .feature-title { font-size: 12px; }
+      .feature-desc { font-size: 13px; }
+
+      /* tables — smaller, stay scrollable */
+      table { font-size: 13px; }
+      th { font-size: 11px; padding: 8px 10px; }
+      td { padding: 8px 10px; font-size: 13px; }
+      td code { font-size: 11px; }
+
+      /* code blocks */
+      pre { font-size: 12px; padding: 14px; }
+      code { font-size: 12px; }
+
+      /* steps — stack vertically */
+      .step { flex-direction: column; gap: 10px; }
+      .step-num { width: 34px; height: 34px; font-size: 13px; }
+      .step-content h3 { margin-top: 0; }
+
+      /* callout */
+      .callout { font-size: 13px; padding: 12px 14px; }
+
+      /* roadmap */
+      .roadmap-list li { font-size: 14px; padding: 8px 0; }
+      .roadmap-list li::before { font-size: 12px; }
+
+      /* section imgs */
+      .section-img { min-height: 160px; }
+
+      /* footer */
+      footer { font-size: 12px; }
+    }
+
+    /* ════════════════════════════════
+       RWD — Small mobile  ≤ 380px
+    ════════════════════════════════ */
+    @media (max-width: 380px) {
+      .hero h1 { font-size: 20px; }
+      h2 { font-size: 18px; }
+      .nav-inner a:not(.nav-brand) { display: none; }
+      .nav-inner { justify-content: space-between; }
+    }
   </style>
 </head>
 <body>
