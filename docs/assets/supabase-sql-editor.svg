@@ -1,0 +1,30 @@
+<svg width="1200" height="620" viewBox="0 0 1200 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="620" fill="#0e0e0e"/>
+  <style>text{font-family:"IBM Plex Mono","JetBrains Mono",monospace}.a{fill:#00e87a}.y{fill:#e8ff00}.t{fill:#f0f0f0}.m{fill:#888}.b{stroke:#3a3a3a;stroke-width:2}.line{stroke:#2a2a2a;stroke-width:1}.kw{fill:#ff79c6}.str{fill:#f1fa8c}.fn{fill:#50fa7b}</style>
+  <rect x="30" y="30" width="1140" height="560" fill="#141414" class="b"/>
+  <rect x="30" y="30" width="1140" height="52" fill="#101010"/>
+  <text x="56" y="64" class="a" font-size="17" font-weight="600">Supabase</text>
+  <text x="176" y="64" class="m" font-size="13">prompt-editor / Database</text>
+  <rect x="54" y="112" width="210" height="438" fill="#0e0e0e" class="b"/>
+  <text x="78" y="150" class="m" font-size="13">Authentication</text>
+  <text x="78" y="190" class="t" font-size="13">Database</text>
+  <rect x="70" y="216" width="170" height="36" fill="#13231a" stroke="#00e87a" stroke-width="2"/>
+  <text x="88" y="239" class="a" font-size="13">SQL Editor</text>
+  <text x="78" y="286" class="m" font-size="13">Table Editor</text>
+  <text x="78" y="326" class="m" font-size="13">Storage</text>
+  <text x="78" y="366" class="m" font-size="13">Edge Functions</text>
+  <rect x="292" y="112" width="838" height="438" fill="#0e0e0e" class="b"/>
+  <rect x="316" y="136" width="790" height="46" fill="#141414" class="line"/>
+  <text x="338" y="165" class="t" font-size="15">RLS policies and grants</text>
+  <rect x="984" y="144" width="96" height="30" fill="#00e87a"/>
+  <text x="1013" y="164" fill="#07120c" font-size="12" font-weight="600">RUN</text>
+  <rect x="316" y="206" width="790" height="308" fill="#111" class="line"/>
+  <text x="342" y="242" class="m" font-size="13">01</text><text x="386" y="242" class="kw" font-size="14">CREATE POLICY</text><text x="520" y="242" class="str" font-size="14">"projects_insert"</text><text x="690" y="242" class="kw" font-size="14">ON</text><text x="718" y="242" class="t" font-size="14"> projects</text>
+  <text x="342" y="274" class="m" font-size="13">02</text><text x="386" y="274" class="kw" font-size="14">FOR INSERT WITH CHECK</text><text x="594" y="274" class="t" font-size="14"> (auth.uid() = user_id);</text>
+  <text x="342" y="330" class="m" font-size="13">04</text><text x="386" y="330" class="kw" font-size="14">GRANT ALL ON</text><text x="510" y="330" class="t" font-size="14"> projects </text><text x="606" y="330" class="kw" font-size="14">TO</text><text x="634" y="330" class="fn" font-size="14"> authenticated;</text>
+  <text x="342" y="362" class="m" font-size="13">05</text><text x="386" y="362" class="kw" font-size="14">GRANT ALL ON</text><text x="510" y="362" class="t" font-size="14"> shots </text><text x="586" y="362" class="kw" font-size="14">TO</text><text x="614" y="362" class="fn" font-size="14"> authenticated;</text>
+  <text x="342" y="394" class="m" font-size="13">06</text><text x="386" y="394" class="kw" font-size="14">GRANT ALL ON</text><text x="510" y="394" class="t" font-size="14"> prompts </text><text x="604" y="394" class="kw" font-size="14">TO</text><text x="632" y="394" class="fn" font-size="14"> authenticated;</text>
+  <text x="342" y="450" class="m" font-size="13">08</text><text x="386" y="450" class="kw" font-size="14">ALTER TABLE</text><text x="502" y="450" class="t" font-size="14"> prompts ADD CONSTRAINT prompts_shot_id_unique UNIQUE (shot_id);</text>
+  <rect x="316" y="530" width="790" height="1" fill="#2a2a2a"/>
+  <text x="316" y="562" class="y" font-size="12">Ready to execute SQL in the project database</text>
+</svg>

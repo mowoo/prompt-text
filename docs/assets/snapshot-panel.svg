@@ -1,0 +1,24 @@
+<svg width="900" height="620" viewBox="0 0 900 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="620" fill="#0e0e0e"/><style>text{font-family:"IBM Plex Mono","JetBrains Mono",monospace}.a{fill:#e8ff00}.t{fill:#f0f0f0}.m{fill:#888}.b{stroke:#3a3a3a;stroke-width:2}.thin{stroke:#2a2a2a;stroke-width:1}.blue{fill:#4fc3f7}.purple{fill:#bd93f9}.orange{fill:#ff9f43}</style>
+  <rect x="240" y="34" width="420" height="552" fill="#141414" class="b"/>
+  <rect x="264" y="62" width="372" height="44" fill="#0e0e0e" class="thin"/>
+  <text x="286" y="90" class="a" font-size="15">SNAPSHOTS</text>
+  <rect x="524" y="70" width="88" height="28" fill="#e8ff00"/><text x="543" y="89" fill="#0e0e0e" font-size="11" font-weight="600">SAVE</text>
+  <rect x="264" y="130" width="372" height="96" fill="#0e0e0e" stroke="#e8ff00" stroke-width="2"/>
+  <text x="286" y="160" class="t" font-size="14">v3 - neon rain final</text>
+  <rect x="286" y="174" width="82" height="22" fill="#112634" stroke="#4fc3f7"/><text x="302" y="190" class="blue" font-size="10">LTX-Video</text>
+  <text x="386" y="190" class="m" font-size="11">2026-05-28 22:08</text>
+  <text x="286" y="214" class="a" font-size="11">EXPAND</text><text x="380" y="214" class="m" font-size="11">RESTORE</text><text x="486" y="214" class="m" font-size="11">DELETE</text>
+  <rect x="264" y="246" width="372" height="96" fill="#0e0e0e" class="thin"/>
+  <text x="286" y="276" class="t" font-size="14">v2 - stronger camera</text>
+  <rect x="286" y="290" width="60" height="22" fill="#261d35" stroke="#bd93f9"/><text x="304" y="306" class="purple" font-size="10">FLUX</text>
+  <text x="366" y="306" class="m" font-size="11">2026-05-28 21:54</text>
+  <text x="286" y="330" class="m" font-size="11">EXPAND</text><text x="380" y="330" class="m" font-size="11">RESTORE</text><text x="486" y="330" class="m" font-size="11">DELETE</text>
+  <rect x="264" y="362" width="372" height="96" fill="#0e0e0e" class="thin"/>
+  <text x="286" y="392" class="t" font-size="14">v1 - first translation</text>
+  <rect x="286" y="406" width="86" height="22" fill="#332315" stroke="#ff9f43"/><text x="300" y="422" class="orange" font-size="10">Seedance</text>
+  <text x="392" y="422" class="m" font-size="11">2026-05-28 21:41</text>
+  <text x="286" y="446" class="m" font-size="11">EXPAND</text><text x="380" y="446" class="m" font-size="11">RESTORE</text><text x="486" y="446" class="m" font-size="11">DELETE</text>
+  <rect x="264" y="478" width="372" height="64" fill="#0e0e0e" class="thin"/>
+  <text x="286" y="516" class="m" font-size="13">No automatic versions are hidden.</text>
+</svg>

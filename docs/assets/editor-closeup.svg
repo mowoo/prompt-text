@@ -1,0 +1,27 @@
+<svg width="1200" height="620" viewBox="0 0 1200 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="620" fill="#0e0e0e"/><style>text{font-family:"IBM Plex Mono","JetBrains Mono",monospace}.a{fill:#e8ff00}.t{fill:#f0f0f0}.m{fill:#888}.b{stroke:#3a3a3a;stroke-width:2}.thin{stroke:#2a2a2a;stroke-width:1}</style>
+  <rect x="36" y="36" width="1128" height="548" fill="#141414" class="b"/>
+  <rect x="66" y="66" width="1068" height="58" fill="#0e0e0e" class="thin"/>
+  <text x="88" y="102" class="t" font-size="16">Shot 001 · Prompt Editor</text>
+  <rect x="870" y="78" width="128" height="30" fill="#1a1a1a" stroke="#e8ff00" stroke-width="2"/><text x="891" y="98" class="a" font-size="12">LTX-VIDEO</text>
+  <rect x="1014" y="78" width="92" height="30" fill="#e8ff00"/><text x="1038" y="98" fill="#0e0e0e" font-size="12" font-weight="600">COPY</text>
+  <rect x="66" y="154" width="510" height="318" fill="#0e0e0e" class="b"/><rect x="624" y="154" width="510" height="318" fill="#0e0e0e" class="b"/>
+  <text x="88" y="190" class="a" font-size="13">CHINESE SOURCE</text><text x="646" y="190" class="a" font-size="13">MODEL PROMPT</text>
+  <text x="88" y="244" class="t" font-size="16">一位穿黑色風衣的角色站在雨夜街口，</text>
+  <text x="88" y="280" class="t" font-size="16">霓虹燈從濕地面反射，鏡頭緩慢推近，</text>
+  <text x="88" y="316" class="t" font-size="16">背景有薄霧與遠處車燈。</text>
+  <text x="646" y="242" class="t" font-size="15">Cinematic noir scene, a character in a</text>
+  <text x="646" y="274" class="t" font-size="15">black trench coat standing on a rainy neon</text>
+  <text x="646" y="306" class="t" font-size="15">street corner, wet asphalt reflections,</text>
+  <text x="646" y="338" class="t" font-size="15">slow dolly-in camera, distant headlights,</text>
+  <text x="646" y="370" class="t" font-size="15">thin mist, high contrast lighting.</text>
+  <rect x="88" y="410" width="132" height="36" fill="#e8ff00"/><text x="118" y="433" fill="#0e0e0e" font-size="12" font-weight="600">TRANSLATE</text>
+  <rect x="234" y="410" width="132" height="36" fill="#1a1a1a" class="b"/><text x="258" y="433" class="t" font-size="12">STRUCTURE</text>
+  <text x="646" y="434" class="m" font-size="12">87 words · auto saved</text>
+  <rect x="66" y="500" width="1068" height="54" fill="#0e0e0e" class="thin"/>
+  <text x="88" y="533" class="a" font-size="12">TAGS</text>
+  <rect x="150" y="513" width="88" height="28" fill="#0e0e0e" stroke="#e8ff00"/><text x="166" y="532" class="a" font-size="11">close-up</text>
+  <rect x="250" y="513" width="94" height="28" fill="#0e0e0e" class="thin"/><text x="264" y="532" class="m" font-size="11">wide shot</text>
+  <rect x="356" y="513" width="78" height="28" fill="#0e0e0e" class="thin"/><text x="371" y="532" class="m" font-size="11">dolly</text>
+  <rect x="446" y="513" width="108" height="28" fill="#0e0e0e" class="thin"/><text x="461" y="532" class="m" font-size="11">volumetric</text>
+</svg>

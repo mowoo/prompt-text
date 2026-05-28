@@ -1,0 +1,24 @@
+<svg width="900" height="620" viewBox="0 0 900 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="620" fill="#0e0e0e"/><style>text{font-family:"IBM Plex Mono","JetBrains Mono",monospace}.a{fill:#e8ff00}.t{fill:#f0f0f0}.m{fill:#888}.b{stroke:#3a3a3a;stroke-width:2}.thin{stroke:#2a2a2a;stroke-width:1}</style>
+  <rect x="220" y="34" width="460" height="552" fill="#141414" class="b"/>
+  <text x="250" y="78" class="a" font-size="15">TAG LIBRARY</text>
+  <rect x="250" y="104" width="400" height="42" fill="#0e0e0e" class="thin"/>
+  <circle cx="274" cy="125" r="8" stroke="#888" stroke-width="2"/><path d="M280 131l10 10" stroke="#888" stroke-width="2"/>
+  <text x="306" y="131" class="m" font-size="12">search camera, motion, character...</text>
+  <text x="250" y="190" class="t" font-size="13">CAMERA DESCRIPTION</text>
+  <rect x="250" y="212" width="92" height="30" fill="#0e0e0e" stroke="#e8ff00"/><text x="266" y="232" class="a" font-size="11">close-up</text>
+  <rect x="354" y="212" width="94" height="30" fill="#0e0e0e" class="thin"/><text x="370" y="232" class="m" font-size="11">wide shot</text>
+  <rect x="460" y="212" width="84" height="30" fill="#0e0e0e" class="thin"/><text x="476" y="232" class="m" font-size="11">aerial</text>
+  <rect x="556" y="212" width="94" height="30" fill="#0e0e0e" class="thin"/><text x="572" y="232" class="m" font-size="11">macro</text>
+  <text x="250" y="292" class="t" font-size="13">CAMERA MOTION</text>
+  <rect x="250" y="314" width="78" height="30" fill="#0e0e0e" class="thin"/><text x="266" y="334" class="m" font-size="11">dolly</text>
+  <rect x="340" y="314" width="72" height="30" fill="#0e0e0e" class="thin"/><text x="356" y="334" class="m" font-size="11">pan</text>
+  <rect x="424" y="314" width="72" height="30" fill="#0e0e0e" class="thin"/><text x="440" y="334" class="m" font-size="11">tilt</text>
+  <rect x="508" y="314" width="98" height="30" fill="#0e0e0e" class="thin"/><text x="524" y="334" class="m" font-size="11">handheld</text>
+  <text x="250" y="394" class="t" font-size="13">CHARACTER DESCRIPTION</text>
+  <rect x="250" y="416" width="112" height="30" fill="#0e0e0e" class="thin"/><text x="266" y="436" class="m" font-size="11">black coat</text>
+  <rect x="374" y="416" width="102" height="30" fill="#0e0e0e" class="thin"/><text x="390" y="436" class="m" font-size="11">silhouette</text>
+  <rect x="488" y="416" width="104" height="30" fill="#0e0e0e" class="thin"/><text x="504" y="436" class="m" font-size="11">confident</text>
+  <rect x="250" y="510" width="400" height="42" fill="#1a1a1a" class="b"/>
+  <text x="414" y="536" class="t" font-size="12">+ ADD CUSTOM TAG</text>
+</svg>

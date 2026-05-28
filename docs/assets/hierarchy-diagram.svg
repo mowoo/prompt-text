@@ -1,0 +1,36 @@
+<svg width="1200" height="520" viewBox="0 0 1200 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="520" fill="#0e0e0e"/>
+  <style>text{font-family:"IBM Plex Mono","JetBrains Mono",monospace}.a{fill:#e8ff00}.t{fill:#f0f0f0}.m{fill:#888}.b{stroke:#3a3a3a;stroke-width:2}.l{stroke:#e8ff00;stroke-width:3}.d{stroke:#4fc3f7;stroke-width:2}</style>
+  <text x="52" y="64" class="a" font-size="18" font-weight="600">DATA HIERARCHY</text>
+  <text x="52" y="92" class="m" font-size="13">Project -> Shot -> Prompt -> Snapshots</text>
+  <rect x="70" y="170" width="230" height="120" fill="#141414" class="b"/>
+  <path d="M105 216h40l14 16h106v42H105z" stroke="#e8ff00" stroke-width="3"/>
+  <text x="105" y="326" class="t" font-size="18">PROJECT</text>
+  <text x="105" y="352" class="m" font-size="13">Campaign / film / series</text>
+  <path d="M300 230H430" class="l"/>
+  <path d="M420 218l20 12-20 12" class="l"/>
+  <rect x="452" y="106" width="220" height="96" fill="#141414" class="b"/>
+  <rect x="452" y="238" width="220" height="96" fill="#141414" class="b"/>
+  <rect x="452" y="370" width="220" height="96" fill="#141414" class="b"/>
+  <text x="486" y="158" class="t" font-size="16">SHOT 001</text>
+  <text x="486" y="290" class="t" font-size="16">SHOT 002</text>
+  <text x="486" y="422" class="t" font-size="16">SHOT 003</text>
+  <circle cx="630" cy="154" r="18" stroke="#4fc3f7" stroke-width="3"/>
+  <circle cx="630" cy="286" r="18" stroke="#4fc3f7" stroke-width="3"/>
+  <circle cx="630" cy="418" r="18" stroke="#4fc3f7" stroke-width="3"/>
+  <path d="M672 154H790M672 286H790M672 418H790" class="l"/>
+  <path d="M780 142l20 12-20 12M780 274l20 12-20 12M780 406l20 12-20 12" class="l"/>
+  <rect x="820" y="110" width="210" height="88" fill="#141414" class="b"/>
+  <rect x="820" y="242" width="210" height="88" fill="#141414" class="b"/>
+  <rect x="820" y="374" width="210" height="88" fill="#141414" class="b"/>
+  <text x="850" y="152" class="a" font-size="15">PROMPT</text>
+  <text x="850" y="177" class="m" font-size="12">model + zh/en text</text>
+  <text x="850" y="284" class="a" font-size="15">PROMPT</text>
+  <text x="850" y="309" class="m" font-size="12">one active prompt</text>
+  <text x="850" y="416" class="a" font-size="15">PROMPT</text>
+  <text x="850" y="441" class="m" font-size="12">auto saved draft</text>
+  <path d="M1030 154h62v-38M1030 154h62v0M1030 154h62v38" class="d"/>
+  <rect x="1102" y="72" width="58" height="28" fill="#1a1a1a" class="b"/><text x="1117" y="91" class="m" font-size="11">v1</text>
+  <rect x="1102" y="140" width="58" height="28" fill="#1a1a1a" class="b"/><text x="1117" y="159" class="m" font-size="11">v2</text>
+  <rect x="1102" y="208" width="58" height="28" fill="#1a1a1a" class="b"/><text x="1117" y="227" class="m" font-size="11">v3</text>
+</svg>
