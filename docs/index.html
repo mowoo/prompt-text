@@ -301,24 +301,6 @@
     .roadmap-list li.pending::before { content: '○'; color: var(--dim); }
     .roadmap-list li.pending { color: var(--dim); }
 
-    /* ── FAQ ── */
-    details {
-      border: 1px solid var(--border); margin-bottom: 8px;
-    }
-    summary {
-      padding: 16px 18px; cursor: pointer;
-      font-size: 15px; color: var(--text);
-      list-style: none; display: flex; justify-content: space-between;
-      align-items: center; user-select: none;
-    }
-    summary::after {
-      content: '+'; color: var(--accent); font-size: 18px; font-weight: 300;
-      transition: transform .2s;
-    }
-    details[open] summary::after { content: '−'; }
-    .faq-body { padding: 0 18px 18px; font-size: 14px; color: var(--muted); }
-    .faq-body pre { margin: 12px 0; }
-
     /* ── Section image ── */
     .section-img {
       width: 100%; background: var(--surface);
@@ -354,7 +336,6 @@
     <a href="#setup">安裝</a>
     <a href="#usage">操作手冊</a>
     <a href="#roadmap">Roadmap</a>
-    <a href="#faq">FAQ</a>
   </div>
 </nav>
 
@@ -666,73 +647,6 @@ curl http://localhost:11434/api/tags</code></pre>
       <li class="pending">圖片 / 影片 → 反推 Prompt（Reverse Prompt）</li>
       <li class="pending">雲端 LLM 整合（OpenAI / Claude API）</li>
     </ul>
-  </section>
-
-  <!-- ── FAQ ── -->
-  <section id="faq">
-    <p class="section-label">FAQ</p>
-    <h2>常見問題</h2>
-
-    <details>
-      <summary>點擊「使用 GitHub 登入」後沒有反應？</summary>
-      <div class="faq-body">
-        <p>確認 <code>src/lib/supabase/middleware.ts</code> 中 <code>/auth/</code> 已列為公開路徑：</p>
-        <pre><code>const isPublicPath =
-  pathname.startsWith('/login') ||
-  pathname.startsWith('/auth/')</code></pre>
-      </div>
-    </details>
-
-    <details>
-      <summary>翻譯按鈕點了沒有回應？</summary>
-      <div class="faq-body">
-        <p>1. 確認 Ollama 正在運行：</p>
-        <pre><code>curl http://localhost:11434/api/tags</code></pre>
-        <p>2. 確認 <code>.env.local</code> 的 model 名稱與 <code>ollama list</code> 一致。</p>
-        <p>3. 重新啟動 dev server（<code>npm run dev</code>）。</p>
-      </div>
-    </details>
-
-    <details>
-      <summary>重新整理後內容消失？</summary>
-      <div class="faq-body">
-        <p>確認已在 Supabase 執行：</p>
-        <pre><code>ALTER TABLE prompts
-  ADD CONSTRAINT prompts_shot_id_unique UNIQUE (shot_id);</code></pre>
-        <p>若已執行仍消失，前往 Supabase Table Editor → prompts，找出重複的 shot_id，保留最舊一筆並刪除其餘。</p>
-      </div>
-    </details>
-
-    <details>
-      <summary>顯示「permission denied for table」？</summary>
-      <div class="faq-body">
-        <pre><code>GRANT ALL ON projects        TO authenticated;
-GRANT ALL ON shots           TO authenticated;
-GRANT ALL ON prompts         TO authenticated;
-GRANT ALL ON prompt_versions TO authenticated;
-GRANT ALL ON tag_library     TO authenticated;</code></pre>
-      </div>
-    </details>
-
-    <details>
-      <summary>可以換用其他 LLM 模型嗎？</summary>
-      <div class="faq-body">
-        <p>可以。修改 <code>.env.local</code>：</p>
-        <pre><code>NEXT_PUBLIC_LOCAL_LLM_MODEL=gemma4:26b</code></pre>
-        <p>重啟 dev server 即可。支援任何 Ollama 相容模型。</p>
-      </div>
-    </details>
-
-    <details>
-      <summary>可以部署到 Vercel 嗎？</summary>
-      <div class="faq-body">
-        <p>可以。需要：</p>
-        <p>1. 在 Vercel 環境變數填入所有 <code>.env.local</code> 的值。</p>
-        <p>2. 將 <code>NEXT_PUBLIC_SITE_URL</code> 改為 Vercel 網址。</p>
-        <p>3. 更新 Supabase GitHub OAuth Callback URL。</p>
-        <p>4. Ollama 功能需自行架設可公開訪問的 LLM API，或改用雲端 API。</p>
-      </div>
-    </details>
   </section>
 
   <!-- ── TECH STACK ── -->
